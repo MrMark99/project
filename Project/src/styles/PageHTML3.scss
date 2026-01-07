@@ -1,0 +1,30 @@
+.PageHTML3 {
+  .page-container {
+    .tagcolor {
+      color: mediumblue;
+    }
+    .tagnamecolor {
+      color: brown;
+    }
+    .image {
+      margin: 0 auto;
+      background-color: #f1f1f1;
+      padding: 4px;
+      width: 500px;
+      height: 175px;
+      border-radius: 5px;
+    }
+    .image12 {
+      @extend .image;
+      height: 40px;
+    }
+    .image13 {
+      @extend .image;
+      width: 700px;
+      height: 154px;
+    }
+    .intro1 {
+      width: 810px;
+    }
+  }
+}

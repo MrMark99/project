@@ -1,0 +1,52 @@
+.PageHTML2 {
+  .page-container {
+    .intro1 {
+      width: 750px;
+      background-color: #eee;
+      border-radius: 5px;
+      padding: 10px 10px;
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+      margin: 10px auto;
+    }
+    .intro2 {
+      @extend .intro1;
+      margin-top: 20px;
+    }
+    .image {
+      margin: 0 auto;
+      background-color: #f1f1f1;
+      padding: 4px;
+      width: 700px;
+      height: 175px;
+      border-radius: 5px;
+      margin-bottom: 50px;
+    }
+    .image5  {
+      @extend .image;
+    }
+    .image6 {
+      @extend .image;
+      height: 67px;
+    }
+    .image7 {
+      @extend .image;
+      height: 49px;
+    }
+    .image8 {
+      @extend .image;
+      height: 30px;
+    }
+    .image9 {
+      @extend .image;
+      height: 32px;
+    }
+    .image10 {
+      @extend .image;
+      height: 32px;
+    }
+    .image11 {
+      @extend .image;
+      height: 247px;
+    }
+  }
+}

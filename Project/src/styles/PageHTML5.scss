@@ -1,0 +1,69 @@
+.PageHTML5 {
+  .page-container {
+    .intro1 {
+      width: 930px;
+    }
+    .image {
+      margin: 0 auto;
+      background-color: #f1f1f1;
+      padding: 4px;
+      width: 600px;
+      height: 120px;
+      border-radius: 5px;
+    }
+    .image21{
+      @extend .image;
+      margin-bottom: 60px;
+    }
+    .image22{
+      @extend .image;
+      height: 117px;
+    }
+    .image23{
+      @extend .image;
+      height: 125px;
+    }
+    .image24{
+      @extend .image22;
+    }
+    .image25{
+      @extend .image22;
+      margin-bottom: 60px;
+    }
+    .image26{
+      @extend .image22;
+      height: 127px;
+      margin-bottom: 60px;
+    }
+    .image27{
+      @extend .image22;
+      height: 127px;
+    }
+    .image28{
+      @extend .image22;
+      height: 125px;
+    }
+    .image29{
+      @extend .image22;
+      height: 121px;
+    }
+    .image30{
+      @extend .image22;
+      height: 127px;
+    }
+    .image31{
+      @extend .image22;
+      height: 127px;
+      margin-bottom: 60px;
+    }
+    .image32{
+      @extend .image22;
+      height: 133px;
+      margin-bottom: 60px;
+    }
+    .image33{
+      @extend .image22;
+      height: 210px;
+    }
+  }
+}

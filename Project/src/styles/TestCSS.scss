@@ -1,0 +1,64 @@
+.TestCSS {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* Карточка теста */
+.test-box,
+.result-box {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Заголовки */
+.test-box h2,
+.result-box h2 {
+  margin-bottom: 10px;
+  color: #1f2933;
+}
+
+.test-box h3 {
+  margin-bottom: 20px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Ответы */
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.answer-btn {
+  padding: 12px;
+  border: 2px solid #e5e7eb;
+  background: #f9fafb;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-position 0.5s ease, transform 0.2s;
+}
+
+.answer-btn:hover {
+  background: #ced6f8;
+  border-color: #6366f1;
+  transform: translate(-1px, -1px);
+
+}
+
+/* Результат */
+.result-box p {
+  margin: 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+}

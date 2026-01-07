@@ -1,0 +1,58 @@
+.PageHTML8 {
+  .page-container {
+    .intro1 {
+      width: 750px;
+    }
+    .image {
+      margin: 0 auto;
+      background-color: #f1f1f1;
+      padding: 4px;
+      width: 700px;
+      height: 38px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+    .image40 {
+      @extend .image;
+      width: 600px;
+    }
+    .image41 {
+      @extend .image;
+      width: 600px;
+      height: 135px;
+    }
+    .image42 {
+      @extend .image41;
+      height: 114px;
+    }
+    .image43 {
+      @extend .image;
+      height: 140px;
+    }
+    .image44 {
+      @extend .image;
+      height: 140px;
+      width: 450px;
+    }
+    .image45 {
+      @extend .image;
+      height: 190px;
+      width: 300px;
+    }
+    .image46 {
+      @extend .image;
+      height: 300px;
+      width: 600px;
+    }
+    .image47 {
+      @extend .image;
+      height: 280px;
+      width: 600px;
+    }
+    .image48 {
+      @extend .image;
+      height: 125px;
+      width: 800px;
+    }
+  }
+}

@@ -1,0 +1,38 @@
+.PageHTML4 {
+  .intro1 {
+    width: 700px;
+  }
+  .image14 {
+    margin: 0 auto;
+    background-color: #f1f1f1;
+    padding: 4px;
+    width: 460px;
+    height: 60px;
+    border-radius: 5px;
+    margin-bottom: 60px;
+  }
+  .image15 {
+    @extend .image14;
+    height: 42px;
+    width: 523px;
+  }
+  .image16 {
+    @extend .image14;
+    height: 42px;
+    width: 705px;
+  }
+  .image17 {
+    @extend .image16;
+  }
+  .image18 {
+    @extend .image16;
+  }
+  .image19 {
+    @extend .image16;
+    height: 230px;
+  }
+  .image20 {
+    @extend .image16;
+    height: 68px;
+  }
+}

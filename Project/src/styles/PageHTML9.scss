@@ -1,0 +1,45 @@
+.PageHTML9 {
+  .page-container {
+    .intro1 {
+      width: 750px;
+    }
+    .image {
+      margin: 0 auto;
+      background-color: #f1f1f1;
+      padding: 4px;
+      width: 700px;
+      height: 38px;
+      border-radius: 5px;
+      margin-bottom: 60px;
+    }
+    .image49 {
+      @extend .image;
+      width: 600px;
+      height: 345px;
+    }
+    .image50 {
+      @extend .image49;
+      height: 480px;
+    }
+    .image51 {
+      @extend .image;
+      height: 45px;
+      width: 600px;
+    }
+    .image52 {
+      @extend .image;
+      height: 38px;
+      width: 600px;
+    }
+    .image53 {
+      @extend .image;
+      height: 38px;
+      width: 600px;
+    }
+    .image54 {
+      @extend .image;
+      height: 98px;
+      width: 600px;
+    }
+  }
+}

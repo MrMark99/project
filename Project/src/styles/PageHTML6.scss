@@ -1,0 +1,46 @@
+.PageHTML6 {
+  .page-container {
+    .image {
+      margin: 0 auto;
+      background-color: #f1f1f1;
+      padding: 4px;
+      width: 700px;
+      height: 38px;
+      border-radius: 5px;
+    }
+    .image34 {
+      @extend .image;
+      margin-bottom: 15px;
+    }
+    .image35 {
+      @extend .image;
+      height: 33px;
+      width: 900px;
+    }
+    .image36 {
+      @extend .image;
+      height: 40px;
+    }
+    .bl_text {
+      color: #3f51b5 !important;
+    }
+
+    .txt1 {
+      color: blue;
+      text-decoration: underline;
+      margin-left: 39px;
+    }
+    .txt2 {
+      color: purple;
+      text-decoration: underline;
+    }
+    .txt3 {
+      color: red;
+      text-decoration: underline;
+      margin-left: 53px;
+    }
+    ul {
+      list-style-position: inside;
+    }
+  }
+}
